@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>プロペラはどこ？ · devtools-propeller</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { margin: 0; min-height: 100svh; display: grid; place-items: center; font: 1rem/1.8 system-ui, sans-serif; }
+    main { width: min(32rem, 82vw); }
+    h1 { margin: .2em 0; font-size: clamp(2rem, 7vw, 3rem); letter-spacing: -.04em; }
+    p { margin: .6em 0; }
+    kbd, code { font-family: ui-monospace, monospace; }
+    kbd { padding: .08em .4em; border: 1px solid currentColor; border-bottom-width: 2px; border-radius: .3em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>プロペラはどこ？</h1>
+    <p><kbd>F12</kbd> で開発者ツールを開き、<strong>Elements（要素）</strong>を選んでください。<code>&lt;html&gt;</code> のすぐ上で回っています。</p>
+  </main>
+  <script type="module">
+    import { startPropeller } from "./index.js";
+
+    startPropeller({ message: "暇なの？" });
+  </script>
+</body>
+</html>
